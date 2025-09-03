@@ -1,0 +1,1 @@
+'1. cd dockercom'  '2. docker-compose -f win11.yml up'  '3. docker-compose -f win11.yml down'
